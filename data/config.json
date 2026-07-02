@@ -1,0 +1,10 @@
+{
+  "bilstm_max_len": 256,
+  "bilstm_vocab_size": 44905,
+  "bilstm_min_freq": 5,
+  "pad_idx": 0,
+  "unk_idx": 1,
+  "bert_model_name": "bert-base-uncased",
+  "bert_max_len": 512,
+  "num_classes": 2
+}
